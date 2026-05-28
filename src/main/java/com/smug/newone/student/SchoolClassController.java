@@ -1,17 +1,16 @@
 package com.smug.newone.student;
 
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
 @RestController
 @RequestMapping("SchoolClass")
-public class SchoolClassControler {
+public class SchoolClassController {
     private final SchoolClassService schoolClassService;
 
-    public SchoolClassControler(SchoolClassService schoolClassService) {
+    public SchoolClassController(SchoolClassService schoolClassService) {
         this.schoolClassService = schoolClassService;
     }
 

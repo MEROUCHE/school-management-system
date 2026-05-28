@@ -1,16 +1,15 @@
 package com.smug.newone.student;
 
-import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 @RestController
 @RequestMapping("student")
-public class StudntController {
+public class StudentController {
     private final StudentService studentService;
 
 
-    public StudntController(StudentService studentService) {
+    public StudentController(StudentService studentService) {
         this.studentService = studentService;
     }
 

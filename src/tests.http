@@ -9,7 +9,7 @@ Content-Type: application/json
   "fname": "samile",
   "lname": "no one",
   "db": "2007-05-23",
-  "pb": "ain defla"
+  "pb": "nope"
 }
 ###
 DELETE http://localhost:8080/student/7
