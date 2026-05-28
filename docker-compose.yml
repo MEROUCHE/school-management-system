@@ -1,0 +1,11 @@
+services:
+  high-shcool-bd:
+    container_name: Postgers-newONE
+    image: postgres:latest
+    environment:
+      POSTGRES_USER: smugless
+      POSTGRES_PASSWORD: aymenaymen_12
+      POSTGRES_DB: highschool
+    ports:
+      - "5332:5432"
+    restart: unless-stopped

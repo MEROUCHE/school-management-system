@@ -1,0 +1,15 @@
+### GET request to example server
+GET http://localhost:8080/student/students
+
+###
+POST http://localhost:8080/student/new
+Content-Type: application/json
+
+{
+  "fname": "samile",
+  "lname": "no one",
+  "db": "2007-05-23",
+  "pb": "ain defla"
+}
+###
+DELETE http://localhost:8080/student/7
